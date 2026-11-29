@@ -29,6 +29,8 @@ from . import parser
 from . import codegen
 from . import codegen_docbook
 
+import utils.transport
+import utils.session
 def find_arg(arg_list, arg_name):
     for a in arg_list:
         if a.name == arg_name:
